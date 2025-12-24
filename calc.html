@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>University of Sydney - GWA Calculator</title>
+<script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>University of Sydney</header>
+<nav>
+<img src="logo.png" class="logo" alt="University Logo">
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="calc.html">GWA Calculator</a>
+<a href="info.html">Clubs</a>
+</div>
+</nav>
+
+<div class="container">
+<h1>Student GWA Calculator</h1>
+<label for="name">Student Name</label>
+<input type="text" id="name" placeholder="Enter your name">
+<label for="level">Grade Level</label>
+<input type="number" id="level" placeholder="Enter grade level">
+<label for="num1">English</label>
+<input type="number" id="num1">
+<label for="num2">Math</label>
+<input type="number" id="num2">
+<label for="num3">Science</label>
+<input type="number" id="num3">
+<label for="num4">Social Studies</label>
+<input type="number" id="num4">
+<label for="num5">ICT</label>
+<input type="number" id="num5">
+<label for="num6">P.E.</label>
+<input type="number" id="num6">
+<button py-click="operation">Calculate GWA</button>
+
+<div id="gwabox">
+  <div id="gwa"></div>
+</div>
+
+<footer>2025 University of Sydney®</footer>
+</div>
+
+<script type="py" src="main.py"></script>
+</body>
+</html>
